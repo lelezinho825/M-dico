@@ -1,2 +1,1 @@
-# M-dico
-sla medico uaiiiiiii
+Creditos:Luis Augusto
